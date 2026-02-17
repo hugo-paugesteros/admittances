@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "admittances"
+dynamic = ["version"]
+authors = [
+  {name = "Hugo Pauget Ballesteros", email = "hugo@paugesteros.com"},
+]
+requires-python = ">=3.9"
+dependencies = [
+    "pandas",
+    "numpy",
+    "librosa",
+    "scipy",
+    "soundfile",
+    "matplotlib",
+    "mocap @ git+https://github.com/hugo-paugesteros/mocap.git",
+    "admittance @ git+https://github.com/hugo-paugesteros/admittance.git",
+    "recordings @ git+https://github.com/hugo-paugesteros/recordings.git"
+]
+description = "Python library for reading and manipulating violin recordings."
+readme = "readme.md"
+
+[tool.hatch.version]
+path = "src/admittances/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/admittances"]
