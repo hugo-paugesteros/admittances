@@ -1,6 +1,6 @@
 PYTHON = venv/bin/python
 
-dataset:
+dataset: clean
 	$(PYTHON) scripts/clean_files.py
 	(cd data/processed && zip -r ../processed.zip *)
 

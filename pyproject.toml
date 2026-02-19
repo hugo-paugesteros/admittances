@@ -16,9 +16,6 @@ dependencies = [
     "scipy",
     "soundfile",
     "matplotlib",
-    "mocap @ git+https://github.com/hugo-paugesteros/mocap.git",
-    "admittance @ git+https://github.com/hugo-paugesteros/admittance.git",
-    "recordings @ git+https://github.com/hugo-paugesteros/recordings.git"
 ]
 description = "Python library for reading and manipulating violin recordings."
 readme = "readme.md"
